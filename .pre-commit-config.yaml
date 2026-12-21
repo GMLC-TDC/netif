@@ -24,13 +24,13 @@ repos:
       - id: codespell
         args: ["--skip=.github/CODE_OF_CONDUCT.md"]
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: v23.1.5
+    rev: v23.1.8
     hooks:
       - id: clang-format
         types:
           - c++
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1-1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
         args: [-x]
